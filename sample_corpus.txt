@@ -1,0 +1,5 @@
+Software grows from small decisions repeated with care.
+Every function should have a reason to exist.
+Readable code helps teams move faster and recover from mistakes.
+Data can reveal patterns, but judgment turns patterns into useful products.
+The best tools feel quiet, reliable, and close to the work.

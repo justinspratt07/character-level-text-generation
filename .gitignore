@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.pyc
+*.pyo
+*.pyd
+generated.txt
+model.pkl
+.DS_Store
